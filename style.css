@@ -1,0 +1,398 @@
+/* ===== Theme ===== */
+:root {
+  --black: #0a0710;
+  --black-soft: #140e1c;
+  --card: #1a1224;
+  --purple: #8b3fd9;
+  --purple-light: #c08cff;
+  --purple-dark: #4b1a7a;
+  --text: #e6dcf2;
+  --muted: #a493b8;
+  --border: rgba(139, 63, 217, 0.35);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--text);
+  background-color: var(--black);
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(139, 63, 217, 0.15), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(75, 26, 122, 0.2), transparent 45%);
+  background-attachment: fixed;
+}
+
+a {
+  color: var(--purple-light);
+  text-decoration: none;
+}
+
+/* ===== Navigation ===== */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(10, 7, 16, 0.9);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-logo {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 1.4rem;
+  color: var(--purple-light);
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 0.85rem;
+  color: var(--muted);
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--purple-light);
+}
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero-ornament {
+  color: var(--purple);
+  letter-spacing: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.hero-name {
+  font-family: "UnifrakturMaguntia", "Cinzel Decorative", serif;
+  font-size: clamp(3.5rem, 11vw, 7rem);
+  font-weight: 400;
+  color: var(--text);
+  text-shadow: 0 0 25px rgba(139, 63, 217, 0.7);
+  line-height: 1.1;
+}
+
+.hero-type {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 1.3rem;
+  color: var(--purple-light);
+  margin-top: 0.8rem;
+  letter-spacing: 3px;
+}
+
+.hero-tagline {
+  font-style: italic;
+  color: var(--muted);
+  margin: 1rem 0 1.5rem;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.hero-meta span {
+  padding: 0.3rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  font-size: 1rem;
+  background: var(--black-soft);
+}
+
+.btn {
+  font-family: "Cinzel Decorative", serif;
+  padding: 0.8rem 2rem;
+  border: 1px solid var(--purple);
+  color: var(--text);
+  background: linear-gradient(135deg, var(--purple-dark), var(--purple));
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+  box-shadow: 0 0 20px var(--purple);
+  transform: translateY(-2px);
+}
+
+/* ===== Sections ===== */
+main {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.section-title {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2rem;
+  color: var(--purple-light);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-title span {
+  color: var(--purple);
+  margin-right: 0.4rem;
+}
+
+.section-title::after {
+  content: "\2020  \2726  \2020";
+  display: block;
+  font-size: 1rem;
+  color: var(--purple);
+  margin-top: 0.5rem;
+  letter-spacing: 0.5rem;
+}
+
+.section-intro {
+  text-align: center;
+  font-style: italic;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.6);
+}
+
+.card p + p {
+  margin-top: 1rem;
+}
+
+strong {
+  color: var(--purple-light);
+  font-weight: 600;
+}
+
+/* ===== Info boxes ===== */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.info-box {
+  text-align: center;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  background: var(--black-soft);
+}
+
+.info-box h3 {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+}
+
+.info-box p {
+  font-size: 1.3rem;
+  color: var(--purple-light);
+}
+
+/* ===== MBTI ===== */
+.mbti-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.mbti-card {
+  text-align: center;
+  padding: 1.75rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mbti-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(139, 63, 217, 0.5);
+}
+
+.mbti-letter {
+  font-family: "UnifrakturMaguntia", serif;
+  font-size: 4rem;
+  line-height: 1;
+  color: var(--purple-light);
+  text-shadow: 0 0 15px var(--purple);
+  margin-bottom: 0.5rem;
+}
+
+.mbti-card h3 {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.mbti-card p {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.functions h3 {
+  font-family: "Cinzel Decorative", serif;
+  color: var(--purple-light);
+  margin-bottom: 1rem;
+}
+
+.functions ul {
+  list-style: none;
+}
+
+.functions li {
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.functions li:last-child {
+  border-bottom: none;
+}
+
+.functions em {
+  color: var(--muted);
+}
+
+/* ===== Timeline ===== */
+.timeline {
+  border-left: 2px solid var(--purple);
+  padding-left: 1.75rem;
+  margin-left: 0.5rem;
+}
+
+.timeline-item {
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.timeline-item::before {
+  content: "\271D";
+  position: absolute;
+  left: -2.55rem;
+  top: 1.2rem;
+  color: var(--purple-light);
+  background: var(--black);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.timeline-date {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 0.85rem;
+  color: var(--purple);
+}
+
+.timeline-item h3 {
+  font-size: 1.4rem;
+  margin: 0.3rem 0;
+}
+
+.timeline-place {
+  font-style: italic;
+  color: var(--purple-light);
+  margin-bottom: 0.6rem;
+}
+
+/* ===== Skills ===== */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+}
+
+.skill {
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--purple);
+  background: var(--black-soft);
+  font-size: 1rem;
+}
+
+/* ===== Contact ===== */
+.contact-card {
+  text-align: center;
+}
+
+.contact-line {
+  font-size: 1.2rem;
+  color: var(--purple-light);
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 650px) {
+  .nav {
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .nav-links {
+    gap: 0.9rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.75rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .card {
+    padding: 1.25rem;
+  }
+}
