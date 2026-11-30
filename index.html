@@ -1,166 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hadia Eman | Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hadia Eman · Portfolio</title>
+  <meta name="description" content="Hadia Eman, BS Computer Science student at Air University E-9 Campus, Islamabad.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <!-- Navigation -->
-  <nav class="nav">
-    <a href="#home" class="nav-logo">H&#10013;E</a>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#type">The Type</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- Hero -->
-  <header id="home" class="hero">
-    <p class="hero-ornament">&#10022; &#9789; &#10022; &#9790; &#10022;</p>
-    <h1 class="hero-name">Hadia Eman</h1>
-    <p class="hero-type">INTP &mdash; The Logician</p>
-    <p class="hero-tagline">"ts pmo ngl"</p>
-    <div class="hero-meta">
-      <span>BSCS EV &middot; 1st Semester</span>
-      <span>Air University, E-9 Campus</span>
-      <span>Roll No. 2603007</span>
-    </div>
-    <a href="#about" class="btn">Enter the Crypt</a>
+  <header class="top">
+    <a class="logo" href="#home" aria-label="Home">HE</a>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
+    <a class="top-btn" href="#contact">Contact</a>
   </header>
-
   <main>
-
-    <!-- About -->
-    <section id="about" class="section">
-      <h2 class="section-title"><span>I.</span> About Me</h2>
-      <div class="card">
-        <p>
-          I am a first-semester Computer Science student at <strong>Air University, E-9 Campus, Islamabad</strong>.
-          Born and raised in <strong>Jhelum</strong>, I moved to <strong>Islamabad</strong> to pursue my studies
-          and follow my curiosity into the world of technology.
-        </p>
-        <p>
-          Like any true introvert, I recharge in silence and think in patterns. I'm drawn to
-          meaning beneath the surface &mdash; in people, in problems, and in code.
-        </p>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="hello">Hi, I’m</p>
+        <h1><span>Hadia</span><br><span>Eman</span></h1>
+        <p class="intro">Computer science student at Air University, learning to build things with code. I enjoy solving problems and working with people.</p>
+        <a class="btn" href="#contact">Get in touch</a>
       </div>
-      <div class="info-grid">
-        <div class="info-box">
-          <h3>Origin</h3>
-          <p>Jhelum, Punjab</p>
-        </div>
-        <div class="info-box">
-          <h3>Current Haunt</h3>
-          <p>Islamabad</p>
-        </div>
-        <div class="info-box">
-          <h3>Roll Number</h3>
-          <p>2603007</p>
-        </div>
+      <aside class="idcard" aria-label="Student card">
+        <div class="idcard-top"><span class="chip"></span><span>Air University · E-9 Campus</span></div>
+        <h2>Hadia Eman</h2>
+        <p class="program">BS Computer Science (BSCSev)<br>1st Semester</p>
+        <dl><div><dt>Roll no.</dt><dd>2603007</dd></div><div><dt>City</dt><dd>Islamabad</dd></div></dl>
+      </aside>
+    </section>
+    <section id="about">
+      <h2 class="title"><span class="ch">No. 1</span>About me</h2>
+      <div class="about-grid">
+        <p>I’m a first-semester BS Computer Science student at Air University, E-9 Campus. I’m originally from Jhelum and now live in Islamabad for my studies.</p>
+        <p>I’m learning programming and building my foundations. Before university I also worked remotely in customer service, which taught me to communicate clearly and stay calm under pressure.</p>
       </div>
     </section>
-
-    <!-- MBTI -->
-    <section id="type" class="section">
-      <h2 class="section-title"><span>II.</span> The Type</h2>
-      <p class="section-intro">Four letters, one soul. My personality, decoded.</p>
-      <div class="mbti-grid">
-        <div class="mbti-card">
-          <div class="mbti-letter">I</div>
-          <h3>Introverted</h3>
-          <p>Draws strength from solitude and deep thought.</p>
-        </div>
-        <div class="mbti-card">
-          <div class="mbti-letter">N</div>
-          <h3>Intuitive</h3>
-          <p>Sees patterns, possibilities and the bigger picture.</p>
-        </div>
-        <div class="mbti-card">
-          <div class="mbti-letter">T</div>
-          <h3>Thinking</h3>
-          <p>Driven by logic, analysis and the need to understand how things work.</p>
-        </div>
-        <div class="mbti-card">
-          <div class="mbti-letter">P</div>
-          <h3>Perceiving</h3>
-          <p>Curious, flexible and always open to new ideas.</p>
-        </div>
-      </div>
-
-      <div class="card functions">
-        <h3>Cognitive Functions</h3>
-        <ul>
-          <li><strong>Ti</strong> &mdash; Introverted Thinking <em>(Dominant)</em></li>
-          <li><strong>Ne</strong> &mdash; Extraverted Intuition <em>(Auxiliary)</em></li>
-          <li><strong>Si</strong> &mdash; Introverted Sensing <em>(Tertiary)</em></li>
-          <li><strong>Fe</strong> &mdash; Extraverted Feeling <em>(Inferior)</em></li>
-        </ul>
+    <section id="experience">
+      <h2 class="title"><span class="ch">No. 2</span>Experience</h2>
+      <article class="panel">
+        <h3>Customer Service Representative</h3>
+        <p class="where">US mobile tyre fitting and vehicle recovery company · Remote · 2 months</p>
+        <p>Supported customers of a tyre fitting and roadside recovery service, working fully remotely.</p>
+      </article>
+    </section>
+    <section id="education">
+      <h2 class="title"><span class="ch">No. 3</span>Education</h2>
+      <div class="panel edu">
+        <div><h3>BS Computer Science (BSCSev)</h3><p>Air University, E-9 Campus, Islamabad</p></div>
+        <span class="pill">Semester 1 · Roll no. 2603007</span>
       </div>
     </section>
-
-    <!-- Education -->
-    <section id="education" class="section">
-      <h2 class="section-title"><span>III.</span> Education</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="timeline-date">Present</span>
-          <h3>Bachelor of Science in Computer Science (BSCS EV)</h3>
-          <p class="timeline-place">Air University, E-9 Campus, Islamabad</p>
-          <p>Currently in the 1st semester, building foundations in programming, logic and computing.</p>
-        </div>
+    <section id="skills">
+      <h2 class="title"><span class="ch">No. 4</span>Skills</h2>
+      <div class="skills"><span>Learning programming</span><span>Problem solving</span><span>Clear communication</span><span>Customer service</span><span>Remote work</span><span>Time management</span></div>
+    </section>
+    <section id="contact">
+      <div class="contact-box">
+        <h2>Say hi!</h2>
+        <p>Open to internships and learning opportunities. Let’s connect.</p>
+        <a class="btn" href="mailto:hadiaem234@gmail.com">hadiaem234@gmail.com</a>
       </div>
     </section>
-
-    <!-- Experience -->
-    <section id="experience" class="section">
-      <h2 class="section-title"><span>IV.</span> Experience</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="timeline-date">2 Months &middot; Remote</span>
-          <h3>Customer Service Representative</h3>
-          <p class="timeline-place">US-based Car Company</p>
-          <p>
-            Worked remotely handling customer queries for a company in the United States &mdash;
-            communicating with clients across time zones, and applying an INTP's
-            logical, problem-solving mind to resolve issues with patience.
-          </p>
-        </div>
-      </div>
-
-      <div class="skills">
-        <span class="skill">Communication</span>
-        <span class="skill">Empathy</span>
-        <span class="skill">Problem Solving</span>
-        <span class="skill">Remote Work</span>
-        <span class="skill">Client Handling</span>
-        <span class="skill">Time Management</span>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section">
-      <h2 class="section-title"><span>V.</span> Summon Me</h2>
-      <div class="card contact-card">
-        <p>Seek me among the halls of Air University, or send a raven.</p>
-        <p class="contact-line">&#9993; <a href="mailto:emanhadia94@gmail.com">emanhadia94@gmail.com</a></p>
-        <p class="contact-line">&#9906; Islamabad, Pakistan</p>
-      </div>
-    </section>
-
   </main>
-
-  <footer class="footer">
-    <p>&#10013; &copy; 2026 Hadia Eman &middot; Crafted in the dark &#10013;</p>
-  </footer>
-
+  <footer><p>© 2026 Hadia Eman</p></footer>
 </body>
 </html>
