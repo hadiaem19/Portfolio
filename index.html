@@ -11,11 +11,13 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="progress"></div>
   <header class="top">
     <a class="logo" href="#home" aria-label="Home">HE</a>
     <nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
     <a class="top-btn" href="#contact">Contact</a>
   </header>
+  <div class="ticker " aria-hidden="true"><div class="track"><span>Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ </span><span>Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ </span></div></div>
   <main>
     <section class="hero" id="home">
       <div class="hero-text">
@@ -29,6 +31,10 @@
         <h2>Hadia Eman</h2>
         <p class="program">BS Computer Science (BSCSev)<br>1st Semester</p>
         <dl><div><dt>Roll no.</dt><dd>2603007</dd></div><div><dt>City</dt><dd>Islamabad</dd></div></dl>
+      <div class="sticker" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><text><textPath href="#ring">Open to internships ✦ Open to internships ✦</textPath></text></svg>
+          <b>HI!</b>
+        </div>
       </aside>
     </section>
     <section id="about">
@@ -57,6 +63,7 @@
       <h2 class="title"><span class="ch">No. 4</span>Skills</h2>
       <div class="skills"><span>Learning programming</span><span>Problem solving</span><span>Clear communication</span><span>Customer service</span><span>Remote work</span><span>Time management</span></div>
     </section>
+    <div class="ticker dark" aria-hidden="true"><div class="track"><span>Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ </span><span>Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ Hadia Eman ✦ BS Computer Science ✦ Air University E-9 ✦ Problem solver ✦ Learning to code ✦ </span></div></div>
     <section id="contact">
       <div class="contact-box">
         <h2>Say hi!</h2>
@@ -66,5 +73,30 @@
     </section>
   </main>
   <footer><p>© 2026 Hadia Eman</p></footer>
+  <script>
+    document.documentElement.classList.add("js");
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".title, .about-grid p, .panel, .skills span, .contact-box").forEach(function (el, i) {
+      el.classList.add("reveal");
+      el.style.setProperty("--d", (i % 5) * 70 + "ms");
+      io.observe(el);
+    });
+    var card = document.querySelector(".idcard"), hero = document.querySelector(".hero");
+    if (card && matchMedia("(hover:hover) and (min-width:821px)").matches) {
+      hero.addEventListener("mousemove", function (e) {
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - (r.left + r.width / 2)) / r.width, y = (e.clientY - (r.top + r.height / 2)) / r.height;
+        card.style.transform = "perspective(900px) rotate(" + (3 + x * 4) + "deg) rotateX(" + (-y * 8) + "deg) rotateY(" + (x * 10) + "deg)";
+      });
+      hero.addEventListener("mouseleave", function () { card.style.transform = ""; });
+    }
+    var bar = document.querySelector(".progress");
+    addEventListener("scroll", function () {
+      var d = document.documentElement;
+      bar.style.width = (d.scrollTop / (d.scrollHeight - d.clientHeight) * 100) + "%";
+    }, { passive: true });
+  </script>
 </body>
 </html>
